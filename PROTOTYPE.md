@@ -8,7 +8,7 @@ The API being used for this project is the spoonacular API. For the initial prot
 
 ## Results:
 
-When first searching for a recipe by name, a grid of options is presented to the user and they can then click on a card to find further information about that specific recipe. A new page is rendered that shows the user the a photo of the final product along with the ingredients and steps to follow to create this dish. All of the instructions and ingredients are shown in a list. 
+When first searching for a recipe by name, a grid of options is presented to the user and they can then click on a card to find further information about that specific recipe. A new page is rendered that shows the user a photo of the final product along with the ingredients and steps to follow to create this dish. All of the instructions and ingredients are shown in a list. 
 
 ## Link to the prototype: https://recipe-community.herokuapp.com
 
